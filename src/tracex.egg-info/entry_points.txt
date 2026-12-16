@@ -1,0 +1,2 @@
+[console_scripts]
+tracex = tracex.demo:main
